@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WhiteSpace</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- navbar -->
+    <div class="navbar">
+      <div class="logo">
+        <p>White<span>Space</span></p>
+      </div>
+      <nav class="nav-links">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#reviews">Review</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <!-- hero-section -->
+    <div class="hero-section">
+      <div class="hero-text">
+        <h1>Hi,<span>I'</span>m <span>Anas</span></h1>
+        <h2>Frontend Developer &</h2>
+        <h2>Graphic Designer</h2>
+        <p>I create clean, minimal, and user-focused web experiences.</p>
+        <div class="action-btn">
+          <button onclick="location.href = '#contact'">Hire Me</button>
+          <button onclick="location.href = '#portfolio'">View Work</button>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="assets/profile.jpeg" alt="Profile" />
+      </div>
+    </div>
+    <!-- about-section -->
+    <div
+      id="about"
+      class="about-section"
+      data-aos="fade-up"
+      data-aos-duration="3000"
+    >
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p>
+          Hi, I'm Anas — a passionate Graphic Designer with 2.5 years of
+          experience, creating projects that truly satisfy clients.
+        </p>
+        <p>
+          Currently, I’m expanding my skills in Web and App Development,
+          building interactive and user-friendly digital experiences.
+        </p>
+        <div class="about-stats">
+          <p><strong>100+</strong> Graphic Design Projects Completed</p>
+          <p><strong>2.5 Years</strong> of Professional Experience</p>
+          <p><strong>100%</strong> Client Satisfaction</p>
+        </div>
+      </div>
+    </div>
+    <!-- Review-section -->
+    <div
+      id="reviews"
+      class="reviews-section"
+      data-aos="fade-up"
+      data-aos-duration="3000"
+    >
+      <h2>Client Reviews</h2>
+      <div class="reviews-container">
+        <!-- Card 1 -->
+        <div class="review-card">
+          <img src="assets/review 1" alt="Client 1" />
+          <h4>Client A</h4>
+          <p>
+            "Anas delivered exactly what we wanted! The designs were creative
+            and professional."
+          </p>
+        </div>
+        <!-- Card 2 -->
+        <div class="review-card">
+          <img src="assets/review 2" alt="Client 2" />
+          <h4>Client B</h4>
+          <p>
+            "100% satisfied with the project. Highly recommend for anyone
+            needing quality graphic design."
+          </p>
+        </div>
+        <!-- Card 3 -->
+        <div class="review-card">
+          <img src="assets/review 3" alt="Client 3" />
+          <h4>Client C</h4>
+          <p>
+            "Fast, responsive, and amazing design skills. Will definitely work
+            again!"
+          </p>
+        </div>
+        <!-- Card 4 -->
+        <div class="review-card">
+          <img src="assets/review 4" alt="Client 4" />
+          <h4>Client D</h4>
+          <p>
+            "Creative, professional, and delivered on time. Great experience!"
+          </p>
+        </div>
+        <!-- Card 5 -->
+        <div class="review-card">
+          <img src="assets/review 5" alt="Client 5" />
+          <h4>Client E</h4>
+          <p>
+            "Highly skilled designer, very satisfied with all projects
+            completed."
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- portfolio-section -->
+    <div
+      id="portfolio"
+      class="portfolio-section"
+      data-aos="fade-up"
+      data-aos-duration="3000"
+    >
+      <h2>Portfolio</h2>
+      <div class="banner">
+        <div class="slider" style="--quantity: 10">
+          <div class="item" style="--position: 1">
+            <img src="assets/jpeg1.jpg" alt="Project 1" />
+          </div>
+          <div class="item" style="--position: 2">
+            <img src="assets/jpeg2.jpg" alt="Project 2" />
+          </div>
+          <div class="item" style="--position: 3">
+            <img src="assets/jpeg3.jpg" alt="Project 3" />
+          </div>
+          <div class="item" style="--position: 4">
+            <img src="assets/jpeg4.jpg" alt="Project 4" />
+          </div>
+          <div class="item" style="--position: 5">
+            <img src="assets/jpeg5.jpg" alt="Project 5" />
+          </div>
+          <div class="item" style="--position: 6">
+            <img src="assets/jpeg6.jpg" alt="Project 6" />
+          </div>
+          <div class="item" style="--position: 7">
+            <img src="assets/jpeg7.jpg" alt="Project 7" />
+          </div>
+          <div class="item" style="--position: 8">
+            <img src="assets/jpeg8.jpg" alt="Project 8" />
+          </div>
+          <div class="item" style="--position: 9">
+            <img src="assets/jpeg9.jpg" alt="Project 9" />
+          </div>
+          <div class="item" style="--position: 10">
+            <img src="assets/jpeg10.jpg" alt="Project 10" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- contect-section -->
+    <div
+      id="contact"
+      class="contact-section"
+      data-aos="fade-up"
+      data-aos-duration="3000"
+    >
+      <h2>Contact Me</h2>
+      <p>Let's work together! Send me a message.</p>
+
+      <form class="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <input type="text" name="subject" placeholder="Subject" required />
+        <textarea
+          name="message"
+          placeholder="Your Message"
+          rows="6"
+          required
+        ></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+    <!-- footer -->
+    <footer class="footer" data-aos="fade-up" data-aos-duration="3000">
+      <div class="footer-logo">
+        <p>White<span>Space</span></p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://facebook.com" target="_blank"
+          ><i class="fab fa-facebook-f"></i
+        ></a>
+        <a href="https://github.com" target="_blank"
+          ><i class="fab fa-github"></i
+        ></a>
+        <a href="https://linkedin.com" target="_blank"
+          ><i class="fab fa-linkedin-in"></i
+        ></a>
+      </div>
+      <p class="copyright">&copy; 2026 WhiteSpace. All rights reserved.</p>
+    </footer>
+    <!-- AOS animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
